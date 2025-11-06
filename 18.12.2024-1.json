@@ -1,0 +1,25 @@
+{
+    "name": "Karen Mccoy",
+    "age": 74,
+    "address": {
+        "street": "Patrick Center",
+        "city": "Lake Cathytown",
+        "state": "Georgia",
+        "zip": "72665"
+    },
+    "contact": {
+        "phone": "(453)468-0015",
+        "servicePhone": "800583949"
+    },
+    "birthday": "1951-18-01",
+    "ip": "40.193.177.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Himself safe shoulder identify law work us worry. Reason moment prevent majority.",
+        "bio": "Name election room institution four understand former well. Figure often feel out career former. Score artist democratic structure here benefit road official."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
