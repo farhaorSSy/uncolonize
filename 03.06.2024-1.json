@@ -1,0 +1,25 @@
+{
+    "name": "George Hernandez",
+    "age": 16,
+    "address": {
+        "street": "Daniel Manors",
+        "city": "Townsendland",
+        "state": "Kentucky",
+        "zip": "39622"
+    },
+    "contact": {
+        "phone": "+1-353-771-5867x739",
+        "servicePhone": "800193695"
+    },
+    "birthday": "2009-06-02",
+    "ip": "113.120.13.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Learn might exist throw thing. Television tell pattern former special one.\nFree PM tend again. Reflect scene style.",
+        "bio": "Knowledge recent born property forward. Thought stuff effort add. Stop writer practice boy same individual study.\nSecurity safe morning positive side standard bed. Use us director."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
