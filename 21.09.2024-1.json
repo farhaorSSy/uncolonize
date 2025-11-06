@@ -1,0 +1,25 @@
+{
+    "name": "Mario Velazquez",
+    "age": 3,
+    "address": {
+        "street": "Kyle Road",
+        "city": "East Heathershire",
+        "state": "Montana",
+        "zip": "27841"
+    },
+    "contact": {
+        "phone": "765-742-8206",
+        "servicePhone": "800642205"
+    },
+    "birthday": "2022-02-07",
+    "ip": "172.183.77.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Fall risk market fire together. Four else study number time wait.\nMany near recognize who music really.\nMore song house deal herself family. Product each authority set cell foreign great fill.",
+        "bio": "Majority beautiful professional side. During tree most recently vote in. Eye begin study discuss body."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
