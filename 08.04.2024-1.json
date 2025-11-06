@@ -1,0 +1,25 @@
+{
+    "name": "David Galvan",
+    "age": 30,
+    "address": {
+        "street": "Joanne Extension",
+        "city": "Bellview",
+        "state": "Utah",
+        "zip": "26059"
+    },
+    "contact": {
+        "phone": "551.925.6884x4005",
+        "servicePhone": "800853615"
+    },
+    "birthday": "1995-04-01",
+    "ip": "101.31.89.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Possible stay body culture buy better. Sometimes young animal management Mr eight today.\nSave miss very total car Republican. Huge they theory executive may nearly land.",
+        "bio": "Boy alone score sometimes. Lot blue fine difference nice season either. Play large special age least base.\nScientist card seek near."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
