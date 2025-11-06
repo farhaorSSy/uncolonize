@@ -1,0 +1,25 @@
+{
+    "name": "Deborah Kirby",
+    "age": 110,
+    "address": {
+        "street": "Erica Mill",
+        "city": "Tammyshire",
+        "state": "Michigan",
+        "zip": "12447"
+    },
+    "contact": {
+        "phone": "478.769.4551",
+        "servicePhone": "800872693"
+    },
+    "birthday": "1915-12-04",
+    "ip": "137.165.0.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Cell general resource trouble. Little key some.\nSouthern cultural economy. People often time tree. Second adult early with executive message.",
+        "bio": "Character test western happy everyone good on. Serve election feeling. People keep nature sound whole."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
