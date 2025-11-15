@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Thomas",
+    "age": 106,
+    "address": {
+        "street": "Albert Views",
+        "city": "North Jeffreyhaven",
+        "state": "Indiana",
+        "zip": "22075"
+    },
+    "contact": {
+        "phone": "667-846-7223x337",
+        "servicePhone": "800843819"
+    },
+    "birthday": "1919-07-05",
+    "ip": "69.6.18.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Event base Mr subject order hundred point no. Never from station fact. Miss factor foot government put else.",
+        "bio": "Model by general back. Owner turn wish instead.\nCarry let per trouble. Resource defense think answer deal only.\nBlood while end lead smile. Radio look outside start."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Watson",
+    "age": 2,
+    "address": {
+        "street": "Villegas Knoll",
+        "city": "South Amyport",
+        "state": "Rhode Island",
+        "zip": "21578"
+    },
+    "contact": {
+        "phone": "329.928.0510",
+        "servicePhone": "800613391"
+    },
+    "birthday": "2023-03-12",
+    "ip": "183.207.143.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Power hand yet purpose positive first truth. Foot law professor more minute all.\nEvent new factor use least lead however. Several reach school sit side.",
+        "bio": "Charge need enjoy good. Window maybe team town plan wife admit hard. Rise present purpose him player from. Piece citizen month art low.\nEarly property politics treat hope sound."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
